@@ -1,0 +1,95 @@
+/* Base Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex; /* Enable Flexbox on the container */
+    flex-wrap: wrap; /* Allow items to wrap for smaller screens */
+}
+
+/* Header Styles */
+.site-header {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    width: 100%; /* Header spans full width */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.site-header nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 0 10px;
+}
+
+/* Footer Styles */
+.site-footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    width: 100%; /* Footer spans full width */
+    margin-top: 20px;
+}
+
+/* Content and Sidebar Styles (Default - Mobile First) */
+.main-content, .sidebar {
+    width: 100%; /* Full width on small screens */
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.main-content {
+    background-color: white;
+    margin-bottom: 20px;
+}
+
+.sidebar {
+    background-color: #e6e6e6;
+}
+
+/* Blog Post and Widget Styles */
+.blog-post {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.widget {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+}
+
+/* Responsive Layout for Tablets and Desktops */
+@media (min-width: 768px) {
+    /* Main layout using Flexbox within the .container */
+    .main-content {
+        /* Take up approximately 70% of the horizontal space */
+        flex: 3; 
+        margin-right: 20px; /* Space between content and sidebar */
+        margin-bottom: 0;
+    }
+
+    .sidebar {
+        /* Take up approximately 30% of the horizontal space */
+        flex: 1; 
+    }
+}
